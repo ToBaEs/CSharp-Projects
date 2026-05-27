@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Ekranlar\AyarlarEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ekranlar\KullaniciEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ekranlar\RandevuEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ekranlar\ServisOnayEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ekranlar\ServisTalebiEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ServisForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sifreSifirlamaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="uyeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="uyeKayitForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="yetkiliForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="yetkiliKayitForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

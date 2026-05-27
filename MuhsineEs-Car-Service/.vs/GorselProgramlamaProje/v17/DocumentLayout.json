@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Codes\\C#\\CSharp-Projects\\MuhsineEs-Car-Service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{522751B9-1F2F-43F8-B721-EB4700D43FF1}|GorselProgramlamaProje\\GorselProgramlamaProje.csproj|d:\\codes\\c#\\csharp-projects\\muhsinees-car-service\\gorselprogramlamaproje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{522751B9-1F2F-43F8-B721-EB4700D43FF1}|GorselProgramlamaProje\\GorselProgramlamaProje.csproj|solutionrelative:gorselprogramlamaproje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "D:\\Codes\\C#\\CSharp-Projects\\MuhsineEs-Car-Service\\GorselProgramlamaProje\\Form1.cs",
+              "RelativeDocumentMoniker": "GorselProgramlamaProje\\Form1.cs",
+              "ToolTip": "D:\\Codes\\C#\\CSharp-Projects\\MuhsineEs-Car-Service\\GorselProgramlamaProje\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "GorselProgramlamaProje\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T10:02:01.954Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
